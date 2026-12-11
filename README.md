@@ -35,6 +35,7 @@ public class Gopika {
 - 💡 Interested in **software development**, **problem solving**, and **emerging technologies**
 - 🌱 Currently learning **MySQL** and strengthening my **DSA & OOP** fundamentals
 - 🏆 Completed NPTEL certification in **Climate Risk Adaptation and Sustainable Development**
+-  🏆 Completed NPTEL certification in **Privacy and online security**
 - 🤖 Certified in **AI Tools & ChatGPT** by Be-10X
 - 🏅 Participated in college-level & online **hackathons** and **paper presentations**
 - 📫 Reach me at **sgopika776@gmail.com**
@@ -48,14 +49,12 @@ public class Gopika {
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
 **Frameworks & Web**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 
@@ -119,8 +118,12 @@ public class Gopika {
 ## 🎤 Webinars & Learning Activities
 
 <details>
-<summary><b>AI Tools & ChatGPT Webinar</b> | Be-10X | Certified</summary>
+
+  <summary><b>AI Tools & ChatGPT Webinar</b> | Be-10X | Certified</summary>
 <br/>
+<summary><b>Computer Networking Webinar</b> | IEEE | Cerified</summary>
+<br/>
+
 
 > `AI Tools` `ChatGPT` `Emerging Tech`
 
@@ -163,11 +166,12 @@ public class Gopika {
 | 🎖️ | Achievement | Details |
 |:---:|---|---|
 | 📜 | NPTEL Certification | Climate Risk Adaptation and Sustainable Development |
+| 📜 | NPTEL Certification | Privacy and Online Security |
 | 🤖 | AI Tools Certification | Be-10X – AI Tools and ChatGPT |
 | 💻 | Hackathon Participant | College-level and online coding hackathons |
 | 📝 | Paper Presentations | PA College, Pollachi & SNS College of Technology, Coimbatore |
 | 🎓 | Academic Performance | Class XII – 88% \| Class X – 87% |
-| 🎓 | Hackathon  | Kongu engineering college| software |
+
 
 
 </div>
@@ -195,6 +199,11 @@ Food Rescue Network
   - Real-time currency conversion web app
   - Tech: HTML, CSS, JavaScript
   - Status: ✅ Frontend Completed
+ 
+Recall
+  - Ai powered knowledge management system
+  - Tech: frontend :typescript, vite, css backend: node.js, express.js, Rest API, database: postgreSQL.
+  - Status: ✅ Frontend , backend , db connection Completed
 
 
 </div>
