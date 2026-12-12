@@ -1,211 +1,277 @@
-<div align="center">
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Hi%20there,%20I'm%20Gopika%20👋&fontSize=38&fontColor=ffffff&animation=twinkling" width="100%"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,50:25213B,100:9B8BC7&text=Gopika%20S&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Developer%20%7C%20Problem%20Solver%20%7C%20Tech%20Enthusiast&descAlignY=58&descSize=16&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=220\&color=0:0D1117,50:25213B,100:9B8BC7\&text=Gopika%20S\&fontSize=55\&fontColor=FFFFFF\&fontAlignY=38\&desc=Developer%20%7C%20Problem%20Solver%20%7C%20Tech%20Enthusiast\&descAlignY=58\&descSize=16\&animation=fadeIn)" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=B.Tech+IT+Student+%40+Nandha+Engineering+College;Learning+Java+%7C+Python+%7C+C%2B%2B;Exploring+Web+Dev+%26+MySQL;Always+curious%2C+always+learning!" alt="Typing SVG" />
-</a>
+\<br/>
 
-<img src="https://komarev.com/ghpvc/?username=gopika-it&label=Profile%20Views&color=70a5fd&style=flat-square" alt="profile views"/>
+### Building things, breaking things, and figuring out why.
 
-</div>
+\<a href="[https://linkedin.com/in/gopika-sasi-kumar](https://linkedin.com/in/gopika-sasi-kumar)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-9B8BC7?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-9B8BC7?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
+\<a href="[https://leetcode.com/Gopika_IT](https://leetcode.com/Gopika_IT)">
+\<img src="[https://img.shields.io/badge/LeetCode-Profile-9B8BC7?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-Profile-9B8BC7?style=for-the-badge\&logo=leetcode\&logoColor=white)"/>
+\</a>
+\<a href="mailto\:sgopika776\@gmail.com">
+\<img src="[https://img.shields.io/badge/Gmail-Contact-9B8BC7?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-9B8BC7?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+\</a>
 
-<br/>
+\<img src="[https://komarev.com/ghpvc/?username=gopika-it&style=flat-square&color=9B8BC7&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=gopika-it\&style=flat-square\&color=9B8BC7\&label=PROFILE+VIEWS)"/>
 
-## 👩‍💻 About Me
+\</div>
+
+---
+
+## `01` — A little about me
 
 ```java
 public class Gopika {
-    String name = "Gopika S";
-    String location = "Tiruppur, Tamil Nadu, India";
-    String degree = "B.Tech - Information Technology";
-    String[] stack = {"C", "Java", "Python", "C++", "HTML", "CSS"};
-    String[] currentlyLearning = {"MySQL", "Data Structures", "Problem Solving"};
-    String funFact = "I speak 4 languages: English, Tamil, Malayalam & Hindi!";
 
-    public String motto() {
-        return "Quick learner, always up for a new challenge 🚀";
-    }
+    String name = "Gopika S";
+    String role = "Software Developer in Progress";
+    String education = "B.Tech Information Technology";
+    String college = "Nandha Engineering College";
+
+    String[] interests = {
+        "Software Development",
+        "Data Structures & Algorithms",
+        "Web Technologies",
+        "Artificial Intelligence"
+    };
+
+    String currentFocus = "Java + SQL + Problem Solving";
+
+    String philosophy =
+        "Understand the problem before writing the code.";
 }
 ```
 
-<img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+- 🎓 Second-year B.Tech Information Technology student.
+- 💻 Interested in building practical software solutions.
+- 🧠 Strengthening my DSA, OOP and database fundamentals.
+- 🌐 Exploring full-stack development and backend technologies.
+- 🤖 Exploring AI tools and their real-world applications.
+- 🎨 Two-time district-level pot painting winner.
+- 🏐 District-level throwball player.
+- 🌍 Comfortable communicating in English, Tamil, Malayalam and Hindi.
 
-- 🎓 Currently pursuing **B.Tech in Information Technology** at Nandha Engineering College, Erode (2025 – 2029)
-- 💡 Interested in **software development**, **problem solving**, and **emerging technologies**
-- 🌱 Currently learning **MySQL** and strengthening my **DSA & OOP** fundamentals
-- 🏆 Completed NPTEL certification in **Climate Risk Adaptation and Sustainable Development**
--  🏆 Completed NPTEL certification in **Privacy and online security**
-- 🤖 Certified in **AI Tools & ChatGPT** by Be-10X
-- 🏅 Participated in college-level & online **hackathons** and **paper presentations**
-- 📫 Reach me at **sgopika776@gmail.com**
+**Currently:** Learning, experimenting, building projects and improving one commit at a time.
 
-<br clear="right"/>
+---
 
-## 🛠️ Tech Stack
+## `02` — Tech Arsenal
 
-**Languages**
+### Programming Languages
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+\<p>
+\<img src="[https://skillicons.dev/icons?i=c,java,python&theme=dark](https://skillicons.dev/icons?i=c,java,python\&theme=dark)"/>
+\</p>
 
-**Frameworks & Web**
+### Web Development
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+\<p>
+\<img src="[https://skillicons.dev/icons?i=html,css,js,react,nodejs,express&theme=dark](https://skillicons.dev/icons?i=html,css,js,react,nodejs,express\&theme=dark)"/>
+\</p>
 
-**Databases**
+### Databases
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+\<p>
+\<img src="[https://skillicons.dev/icons?i=mysql,postgres&theme=dark](https://skillicons.dev/icons?i=mysql,postgres\&theme=dark)"/>
+\</p>
 
-**Tools**
+### Developer Tools
 
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![pgAdmin](https://img.shields.io/badge/pgAdmin-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
-![Google AI Studio](https://img.shields.io/badge/Google_AI_Studio-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=flat-square&logo=google&logoColor=white)
+\<p> \<img src="[https://skillicons.dev/icons?i=vscode,git,github,githubcopilot,androidstudio,npm&theme=dark](https://skillicons.dev/icons?i=vscode,git,github,githubcopilot,androidstudio,npm\&theme=dark)"/> \</p>
 
-<br/>
+### AI & Other Tools
 
-## 🎤 Webinars & Learning Activities
+- Google AI Studio
+- GitHub Copilot
+- Antigravity
+- pgAdmin
 
-<details>
+---
 
-  <summary><b>AI Tools & ChatGPT Webinar</b> | Be-10X | Certified</summary>
-<br/>
-<summary><b>Computer Networking Webinar</b> | IEEE | Cerified</summary>
-<br/>
+## `03` — Featured Projects
 
+Things I've worked on, experimented with and learned from.
 
-> `AI Tools` `ChatGPT` `Emerging Tech`
+### 01. RECALL — Everything You Learn, Connected
 
-- Attended technical sessions on practical applications of AI tools and ChatGPT
-- Explored how generative AI can accelerate learning and productivity
-- Gained certification demonstrating hands-on familiarity with AI-assisted workflows
+**An AI-powered personal learning and knowledge management platform.**
 
-</details>
+A platform designed to transform learning materials into connected knowledge through AI-powered summaries, concept cards, knowledge graphs, quizzes and personalized revision.
 
-<details>
-<summary><b>College & Online Hackathons</b> | Participant</summary>
-<br/>
+**Tech Stack:**
 
-> `Problem Solving` `Teamwork` `Coding`
+- Frontend: React, TypeScript, Vite, CSS
+- Backend: Node.js, Express.js, REST APIs
+- Database: PostgreSQL, pgvector
 
-- Participated in college-level and online hackathons to sharpen coding skills
-- Collaborated in teams under time constraints to build and pitch solutions
-- Strengthened problem-solving and rapid-prototyping abilities
+**Core Features:**
 
-</details>
+- Learning material management
+- AI-powered material understanding
+- Concept cards and knowledge graphs
+- Interactive quizzes
+- Focused revision and learning analytics
 
-<details>
-<summary><b>Paper Presentations</b> | PA College, Pollachi & SNS College of Technology, Coimbatore</summary>
-<br/>
+**Status:** Frontend, backend and database integration completed; ongoing development.
 
-> `Research` `Presentation Skills` `Technical Writing`
+---
 
-- Presented technical papers at inter-college events
-- Practiced articulating technical concepts to an academic audience
-- Built confidence in public speaking and structured technical communication
+### 02. Food Rescue Network
 
-</details>
+**Connecting surplus food with the people who need it.**
 
-<br/>
+An initiative focused on reducing food waste by connecting restaurants and food donors with NGOs and community kitchens.
 
-## 📌 Featured Achievements
+**Tech Stack:**
 
-<div align="center">
+- HTML, CSS, JavaScript
+- Directus
+- PostgreSQL
 
-| 🎖️ | Achievement | Details |
-|:---:|---|---|
-| 📜 | NPTEL Certification | Climate Risk Adaptation and Sustainable Development |
-| 📜 | NPTEL Certification | Privacy and Online Security |
-| 🤖 | AI Tools Certification | Be-10X – AI Tools and ChatGPT |
-| 💻 | Hackathon Participant | College-level and online coding hackathons |
-| 📝 | Paper Presentations | PA College, Pollachi & SNS College of Technology, Coimbatore |
-| 🎓 | Academic Performance | Class XII – 88% \| Class X – 87% |
+**Core Idea:**
 
+- Food donation management
+- Connecting donors with NGOs
+- Reducing food wastage
+- Making surplus food more accessible
 
+**Status:** In Progress.
 
-</div>
-<div align="center">
+---
 
-| 🎖️ |  Extra Achievement | Details |
-|:---:|---|---|
-| 📜 | District level pot painting winner | twice |
-| 📜 | District level throw ball player | - |
+### 03. Student Management System
 
+**A web-based student record management application.**
 
-</div>
-<br>
-</div>
-<div align="center">
+A CRUD application that allows users to register, view, update and delete student records with database integration.
 
-| 🎖️ |  **projects** |
+**Tech Stack:**
 
-Food Rescue Network
-  - AI-powered platform connecting restaurants with NGOs
-  - Tech: HTML, CSS, JavaScript, Directus, PostgreSQL
-  - Status: 🚧 In Progress
+- Frontend: React
+- Backend: Node.js, Express.js
+- Database: PostgreSQL
 
-- 💱 Currency Converter
-  - Real-time currency conversion web app
-  - Tech: HTML, CSS, JavaScript
-  - Status: ✅ Frontend Completed
- 
-Recall
-  - Ai powered knowledge management system
-  - Tech: frontend :typescript, vite, css backend: node.js, express.js, Rest API, database: postgreSQL.
-  - Status: ✅ Frontend , backend , db connection Completed
+**Core Features:**
 
+- Student registration
+- View student records
+- Update student information
+- Delete records
+- Persistent database storage
 
-</div>
+**Status:** Completed.
 
-<br/>
+---
 
-## 🎓 Education
+### 04. Currency Converter
 
-<div align="center">
+**A simple and interactive currency conversion application.**
 
-| Degree | Institution | Year | Score |
-|---|---|:---:|:---:|
-| B.Tech – Information Technology | Nandha Engineering College, Erode | 2025 – 2029 | Pursuing |
-| Higher Secondary (Class XII) | Jaivabai Model Girls Higher Secondary School, Tiruppur |2024- 2025| 88% |
-| Secondary (Class X) | Jaivabai Model Girls Higher Secondary School, Tiruppur | 2022-2023 | 87% |
+A frontend project designed to convert currencies through a user-friendly interface.
 
-</div>
+**Tech Stack:**
 
-## 🌱 Currently Learning
+- HTML
+- CSS
+- JavaScript
 
-```
-📚 Core CS       → Data Structures → Problem Solving, oops, Database Management
-🗄️ Databases     → MySQL, PostgreSQL
-🤖 AI Tools      → ChatGPT, Gemini, Claude → Practical Applications
-💻 Languages     → Java (Advanced)
-🛠️ tools         → Git hub, REST APIs, 
+**Status:** Frontend Completed.
 
-```
+---
 
-## 🌐 Connect with Me
+## `04` — Achievements & Certifications
 
-<div align="center">
+| Achievement        | Details                                             |
+| ------------------ | --------------------------------------------------- |
+| NPTEL              | Climate Risk Adaptation and Sustainable Development |
+| NPTEL              | Privacy and Online Security                         |
+| Be10x              | AI Tools & ChatGPT Certification                    |
+| IEEE               | Computer Networking Webinar                         |
+| Hackathons         | College-level and online participation              |
+| Paper Presentation | PA College, Pollachi                                |
+| Paper Presentation | SNS College of Technology, Coimbatore               |
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/gopika-sasi-kumar)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/Gopika_IT)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sgopika776@gmail.com)
+### Beyond Coding
 
-</div>
+- 🏆 Two-time District-Level Pot Painting Winner.
+- 🏐 District-Level Throwball Player.
+- 🎤 Participated in technical paper presentations.
+- 💡 Participated in hackathons and collaborative technical activities.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
+---
+
+## `05` — Education
+
+| Qualification    | Institution                | Year      | Score    |
+| ---------------- | -------------------------- | --------- | -------- |
+| B.Tech IT        | Nandha Engineering College | 2025–2029 | Pursuing |
+| Higher Secondary | Jaivabai Model Girls HSS   | 2024–2025 | 88%      |
+| Secondary        | Jaivabai Model Girls HSS   | 2022–2023 | 87%      |
+
+---
+
+## `06` — Currently Exploring
+
+| Area             | Focus                                       |
+| ---------------- | ------------------------------------------- |
+| Programming      | Advanced Java, Collections Framework        |
+| Problem Solving  | DSA, LeetCode, logical thinking             |
+| Databases        | MySQL, PostgreSQL, SQL                      |
+| Web Development  | JavaScript, React                           |
+| Backend          | Node.js, Express.js, REST APIs              |
+| Computer Science | OOP, DBMS, OS, Computer Networks            |
+| AI               | Generative AI and practical AI applications |
+
+---
+
+## `07` — GitHub Activity
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=gopika-it&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=gopika-it\&show_icons=true\&theme=midnight-purple\&hide_border=true\&rank_icon=github)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gopika-it&layout=compact&theme=midnight-purple&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=gopika-it\&layout=compact\&theme=midnight-purple\&hide_border=true)"/>
+
+\<br/>
+
+\<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=gopika-it&theme=midnight-purple&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=gopika-it\&theme=midnight-purple\&hide_border=true)"/>
+
+\<br/>
+
+\<img src="[https://github-profile-trophy.vercel.app/?username=gopika-it&theme=discord&no-frame=true&no-bg=true&margin-w=8](https://github-profile-trophy.vercel.app/?username=gopika-it\&theme=discord\&no-frame=true\&no-bg=true\&margin-w=8)"/>
+
+\</div>
+
+---
+
+## `08` — Let's Connect
+
+\<div align="center">
+
+I'm always interested in connecting with developers, exploring new technologies, collaborating on projects and learning from the community.
+
+\<br/>
+
+\<a href="[https://linkedin.com/in/gopika-sasi-kumar](https://linkedin.com/in/gopika-sasi-kumar)">
+\<img src="[https://img.shields.io/badge/LinkedIn-9B8BC7?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-9B8BC7?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
+
+\<a href="[https://github.com/gopika-it](https://github.com/gopika-it)">
+\<img src="[https://img.shields.io/badge/GitHub-9B8BC7?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-9B8BC7?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+
+\<a href="[https://leetcode.com/Gopika_IT](https://leetcode.com/Gopika_IT)"> \<img src="[https://img.shields.io/badge/LeetCode-9B8BC7?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-9B8BC7?style=for-the-badge\&logo=leetcode\&logoColor=white)"/> \</a>
+
+\<a href="mailto\:sgopika776\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-9B8BC7?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-9B8BC7?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+
+\<br/>\<br/>
+
+**"Curiosity is my favourite debugging tool."**
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=120&color=0:9B8BC7,50:25213B,100:0D1117&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=120\&color=0:9B8BC7,50:25213B,100:0D1117\&section=footer)" width="100%"/>
+
+\</div>
