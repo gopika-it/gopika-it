@@ -244,14 +244,14 @@ An AI-powered platform connecting surplus food providers with NGOs and community
 
 ## 🏆 Achievements & Certifications
 
-- NPTEL — Climate Risk Adaptation and Sustainable Development
-- NPTEL — Privacy and Online Security
-- Google Cloud-powered Generative AI Certification
-- Be10x — AI Tools and ChatGPT Workshop
-- Paper Presentation — IRISH 2K26, PA College
-- Paper Presentation — SNS College of Technology
-- Participant in college-level and online hackathons
-- District-level Pot Painting Winner — Two Times
+- NPTEL — Climate Risk Adaptation and Sustainable Development.
+- NPTEL — Privacy and Online Security.
+- Google Cloud-powered Generative AI Certification.
+- Be10x — AI Tools and ChatGPT Workshop.
+- Paper Presentation — IRISH 2K26, PA College.
+- Paper Presentation — SNS College of Technology.
+- Participant in college-level and online hackathons.
+- District-level Pot Painting Winner — Two Times.
 
 ---
 
