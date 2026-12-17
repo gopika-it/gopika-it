@@ -285,6 +285,26 @@ An AI-powered platform connecting surplus food providers with NGOs and community
 
 </div>
 
+<!-- ================= LEETCODE ACTIVITY ================= -->
+
+<h2 align="center">LeetCode Activity</h2>
+
+<div align="center">
+
+<a href="https://leetcode.com/u/Gopika_IT/">
+<img src="https://leetcard.jacoblin.cool/Gopika_IT?theme=dark&font=Fira%20Code&ext=heatmap" width="500"/>
+</a>
+
+<br/><br/>
+
+<a href="https://leetcode.com/u/Gopika_IT/">
+<img src="https://img.shields.io/badge/LeetCode-Profile-9370DB?style=for-the-badge&logo=leetcode&logoColor=white"/>
+</a>
+
+</div>
+
+<br/>
+
 ---
 ---
 
