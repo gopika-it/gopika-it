@@ -186,7 +186,55 @@ A full-stack web application for managing student records with persistent databa
 
 <br/>
 
+<br/>
+
 <!-- PROJECT 3 -->
+
+<table width="100%" border="1">
+<tr>
+<td width="9%" align="center" valign="middle">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=15&duration=900&pause=300&color=A78BFA&center=true&vCenter=true&width=65&lines=03;XOXO;GAME;PLAY" />
+
+</td>
+
+<td width="91%" valign="top">
+
+<h3>03. XOXO Game — Interactive Tic-Tac-Toe</h3>
+
+A browser-based Tic-Tac-Toe application featuring interactive gameplay, an AI-powered computer opponent and persistent score tracking.
+
+**Key Features**
+- Interactive two-player gameplay.
+- Single-player mode against a computer opponent.
+- Minimax algorithm for intelligent computer moves.
+- Automatic win and draw detection.
+- Persistent scoreboard using browser localStorage.
+- Responsive game interface.
+
+**Tech Stack**
+
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
+
+<br/>
+
+`HTML5` `CSS3` `JavaScript` `Minimax Algorithm` `localStorage`
+
+<a href="https://github.com/gopika-it/xoxo_game">
+<img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github"/>
+</a>
+
+<a href="https://xoxo-game-83i6.onrender.com">
+<img src="https://img.shields.io/badge/Live%20Demo-9370DB?style=flat-square&logo=render&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- PROJECT 4 -->
 
 <table width="100%" border="1">
 <tr>
