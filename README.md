@@ -10,9 +10,7 @@
 <tr>
 <td width="32%" align="center" valign="middle">
 
-<img src="https://github.com/gopika-it.png?size=500"
-     width="250"
-     alt="Gopika GitHub Profile Picture"/>
+<img src="https://github.com/gopika-it.png?size=500" width="250" alt="Gopika GitHub Profile Picture"/>
 
 <br/><br/>
 
@@ -28,7 +26,7 @@
 
 <h3>B.Tech Information Technology Student</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=800&color=A78BFA&width=480&lines=Aspiring+Software+Developer;Full+Stack+Development+Enthusiast;Java+%7C+React+%7C+Node.js;PostgreSQL+%7C+Problem+Solving;Building+Ideas+Into+Projects" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=800&color=A78BFA&width=480&lines=Aspiring+Software+Developer;Full+Stack+Development+Enthusiast;Java+%7C+React+%7C+Node.js;PostgreSQL+%7C+Problem+Solving;Building+Ideas+Into+Projects"/>
 
 <br/><br/>
 
@@ -108,13 +106,13 @@ I'm a **B.Tech Information Technology student at Nandha Engineering College**, i
 
 ## 🚀 Featured Projects
 
-<!-- PROJECT 1 -->
+<!-- PROJECT 1: RECALL -->
 
 <table width="100%" border="1">
 <tr>
 <td width="9%" align="center" valign="middle">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=15&duration=900&pause=300&color=A78BFA&center=true&vCenter=true&width=65&lines=01;RECALL;AI;LEARN" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=15&duration=900&pause=300&color=A78BFA&center=true&vCenter=true&width=65&lines=01;RECALL;AI;LEARN"/>
 
 </td>
 
@@ -122,22 +120,52 @@ I'm a **B.Tech Information Technology student at Nandha Engineering College**, i
 
 <h3>01. RECALL — AI-Powered Learning Platform</h3>
 
-An intelligent learning and knowledge-management platform designed to help students capture, understand, connect and retain information.
+An AI-powered learning and knowledge-management platform designed to help students capture, understand, organize and retain information.
+
+**Core Workflow**
+
+`Capture → Understand → Connect → Test → Remember`
 
 **Key Features**
+
+- Upload and manage learning materials such as PDFs, notes, images and other resources.
 - AI-powered summaries and concept explanations.
-- Learning material management.
-- Interactive quizzes and focused revision.
-- Personal knowledge organization and knowledge graphs.
-- Learning analytics and mastery tracking.
+- Interactive AI Tutor for asking questions about learning materials.
+- AI-generated flashcards for active recall.
+- Interactive quizzes to test understanding.
+- My Learning Library for organizing learning resources.
+- Smart Collections for grouping related materials.
+- Personalized revision plans and learning mastery tracking.
 
 **Tech Stack**
 
-<img src="https://skillicons.dev/icons?i=react,ts,vite,nodejs,postgres&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,nodejs,express,postgres&theme=dark"/>
 
 <br/>
 
-`React` `TypeScript` `Node.js` `Express.js` `PostgreSQL`
+`React` `TypeScript` `Vite` `Tailwind CSS` `Node.js` `Express.js` `PostgreSQL` `pgvector`
+
+**AI Integration**
+
+`Groq` – AI Text Generation | `Google Gemini` – Embeddings and OCR
+
+**Deployment Architecture**
+
+| Component | Platform |
+|---|---|
+| Frontend | Vercel |
+| Backend | Render |
+| Database | Neon PostgreSQL |
+
+<br/>
+
+<a href="https://recall-web-mauve.vercel.app/">
+<img src="https://img.shields.io/badge/Live%20Website-9370DB?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<a href="https://github.com/gopika-it/RECALL">
+<img src="https://img.shields.io/badge/GitHub%20Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 </tr>
@@ -145,13 +173,13 @@ An intelligent learning and knowledge-management platform designed to help stude
 
 <br/>
 
-<!-- PROJECT 2 -->
+<!-- PROJECT 2: STUDENT MANAGEMENT -->
 
 <table width="100%" border="1">
 <tr>
 <td width="9%" align="center" valign="middle">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=15&duration=900&pause=300&color=A78BFA&center=true&vCenter=true&width=65&lines=02;CRUD;DATA;SYSTEM" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=15&duration=900&pause=300&color=A78BFA&center=true&vCenter=true&width=65&lines=02;CRUD;DATA;SYSTEM"/>
 
 </td>
 
@@ -162,6 +190,7 @@ An intelligent learning and knowledge-management platform designed to help stude
 A full-stack web application for managing student records with persistent database integration.
 
 **Key Features**
+
 - Register new student records.
 - View and manage student information.
 - Update existing student details.
@@ -176,6 +205,8 @@ A full-stack web application for managing student records with persistent databa
 
 `React` `Node.js` `Express.js` `PostgreSQL`
 
+<br/>
+
 <a href="https://github.com/gopika-it/student_management_system">
 <img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github"/>
 </a>
@@ -186,15 +217,13 @@ A full-stack web application for managing student records with persistent databa
 
 <br/>
 
-<br/>
-
-<!-- PROJECT 3 -->
+<!-- PROJECT 3: XOXO -->
 
 <table width="100%" border="1">
 <tr>
 <td width="9%" align="center" valign="middle">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=15&duration=900&pause=300&color=A78BFA&center=true&vCenter=true&width=65&lines=03;XOXO;GAME;PLAY" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=15&duration=900&pause=300&color=A78BFA&center=true&vCenter=true&width=65&lines=03;XOXO;GAME;PLAY"/>
 
 </td>
 
@@ -205,6 +234,7 @@ A full-stack web application for managing student records with persistent databa
 A browser-based Tic-Tac-Toe application featuring interactive gameplay, an AI-powered computer opponent and persistent score tracking.
 
 **Key Features**
+
 - Interactive two-player gameplay.
 - Single-player mode against a computer opponent.
 - Minimax algorithm for intelligent computer moves.
@@ -220,6 +250,8 @@ A browser-based Tic-Tac-Toe application featuring interactive gameplay, an AI-po
 
 `HTML5` `CSS3` `JavaScript` `Minimax Algorithm` `localStorage`
 
+<br/>
+
 <a href="https://github.com/gopika-it/xoxo_game">
 <img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github"/>
 </a>
@@ -234,14 +266,13 @@ A browser-based Tic-Tac-Toe application featuring interactive gameplay, an AI-po
 
 <br/>
 
-<!-- PROJECT 4 -->
-
+<!-- PROJECT 4: CURRENCY CONVERTER -->
 
 <table width="100%" border="1">
 <tr>
 <td width="9%" align="center" valign="middle">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=15&duration=900&pause=300&color=A78BFA&center=true&vCenter=true&width=65&lines=04;CURRENCY;CONVERTER;LIVE" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=15&duration=900&pause=300&color=A78BFA&center=true&vCenter=true&width=65&lines=04;CURRENCY;CONVERTER;LIVE"/>
 
 </td>
 
@@ -249,22 +280,29 @@ A browser-based Tic-Tac-Toe application featuring interactive gameplay, an AI-po
 
 <h3>04. Currency Converter — Live Exchange Rate Converter</h3>
 
-A simple and user-friendly currency converter application that helps users convert amounts between different currencies with real-time exchange rates.
+A simple and user-friendly currency converter application that helps users convert amounts between different currencies using live exchange rates.
 
 **Key Features**
+
 - Convert between different currencies.
 - Live exchange rate updates.
 - Easy-to-use interface.
 - Instant currency conversion.
 - Supports multiple currencies.
 
-**Live Project:** [Currency Converter](https://currency-converter-1-1xzn.onrender.com/)
-
 **Tech Stack**
 
 <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
 
 <br/>
+
+`HTML5` `CSS3` `JavaScript` `Exchange Rate API`
+
+<br/>
+
+<a href="https://currency-converter-1-1xzn.onrender.com">
+<img src="https://img.shields.io/badge/Live%20Project-9370DB?style=flat-square&logo=render&logoColor=white"/>
+</a>
 
 </td>
 </tr>
@@ -286,14 +324,14 @@ A simple and user-friendly currency converter application that helps users conve
 
 </div>
 
-<!-- ================= LEETCODE ACTIVITY ================= -->
+---
 
-<h2 align="center">LeetCode Activity</h2>
+## 💻 LeetCode Activity
 
 <div align="center">
 
 <a href="https://leetcode.com/u/Gopika_IT/">
-<img src="https://leetcard.jacoblin.cool/Gopika_IT?theme=dark&font=Fira%20Code&ext=heatmap" width="500"/>
+<img src="https://leetcard.jacoblin.cool/Gopika_IT?theme=dark&font=Fira%20Code&ext=heatmap" width="500" alt="LeetCode Activity"/>
 </a>
 
 <br/><br/>
@@ -303,11 +341,6 @@ A simple and user-friendly currency converter application that helps users conve
 </a>
 
 </div>
-
-<br/>
-
----
----
 
 ---
 
@@ -351,7 +384,7 @@ Open Source          → Git, GitHub & Collaboration
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Have+an+interesting+project%3F;Let's+connect+and+build+something!" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Have+an+interesting+project%3F;Let's+connect+and+build+something!"/>
 
 <br/><br/>
 
