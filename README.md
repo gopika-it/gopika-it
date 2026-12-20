@@ -236,34 +236,35 @@ A browser-based Tic-Tac-Toe application featuring interactive gameplay, an AI-po
 
 <!-- PROJECT 4 -->
 
+
 <table width="100%" border="1">
 <tr>
 <td width="9%" align="center" valign="middle">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=15&duration=900&pause=300&color=A78BFA&center=true&vCenter=true&width=65&lines=03;FOOD;BRIDGE;AI" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=15&duration=900&pause=300&color=A78BFA&center=true&vCenter=true&width=65&lines=04;CURRENCY;CONVERTER;LIVE" />
 
 </td>
 
 <td width="91%" valign="top">
 
-<h3>03. FoodBridge AI — Food Redistribution Platform</h3>
+<h3>04. Currency Converter — Live Exchange Rate Converter</h3>
 
-An AI-powered platform connecting surplus food providers with NGOs and community kitchens to reduce food waste and improve food accessibility.
+A simple and user-friendly currency converter application that helps users convert amounts between different currencies with real-time exchange rates.
 
 **Key Features**
-- Connect food donors with organizations.
-- Match surplus food with nearby requirements.
-- Location-based coordination.
-- Secure food handover verification.
-- AI-assisted food matching.
+- Convert between different currencies.
+- Live exchange rate updates.
+- Easy-to-use interface.
+- Instant currency conversion.
+- Supports multiple currencies.
+
+**Live Project:** [Currency Converter](https://currency-converter-1-1xzn.onrender.com/)
 
 **Tech Stack**
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,python&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
 
 <br/>
-
-`React` `Node.js` `Express.js` `MongoDB` `Python`
 
 </td>
 </tr>
