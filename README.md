@@ -22,7 +22,7 @@
 
 <td width="68%" valign="middle">
 
-<h1>Hi, I'm Gopika S 👋</h1>
+<h1>Hi, I'm Gopika S </h1>
 
 <h3>B.Tech Information Technology Student</h3>
 
@@ -60,13 +60,13 @@ Passionate about software development, building practical applications, solving 
 
 I'm a **B.Tech Information Technology student at Nandha Engineering College**, interested in software engineering, backend development and problem-solving.
 
-- 🎓 B.Tech Information Technology | 2025–2029
-- 💻 Interested in Software Engineering and Full-Stack Development
-- 🌱 Learning Java, Data Structures, SQL and Backend Development
-- ⚡ Building applications using React, Node.js and PostgreSQL
-- 🧠 Practicing problem-solving through LeetCode
-- 🚀 Exploring AI-powered applications and emerging technologies
-- 🤝 Interested in collaboration and open-source contributions
+-  B.Tech Information Technology | 2025–2029
+-  Interested in Software Engineering and Full-Stack Development
+-  Learning Java, Data Structures, SQL and Backend Development
+-  Building applications using React, Node.js and PostgreSQL
+-  Practicing problem-solving through LeetCode
+-  Exploring AI-powered applications and emerging technologies
+-  Interested in collaboration and open-source contributions
 
 ---
 
@@ -104,7 +104,7 @@ I'm a **B.Tech Information Technology student at Nandha Engineering College**, i
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 <!-- PROJECT 1: RECALL -->
 
@@ -310,7 +310,7 @@ A simple and user-friendly currency converter application that helps users conve
 
 ---
 
-## 📊 GitHub Statistics
+##  GitHub Statistics
 
 <div align="center">
 
@@ -326,7 +326,7 @@ A simple and user-friendly currency converter application that helps users conve
 
 ---
 
-## 💻 LeetCode Activity
+##  LeetCode Activity
 
 <div align="center">
 
@@ -344,7 +344,7 @@ A simple and user-friendly currency converter application that helps users conve
 
 ---
 
-## 🏆 Achievements & Certifications
+##  Achievements & Certifications
 
 - NPTEL — Climate Risk Adaptation and Sustainable Development.
 - NPTEL — Privacy and Online Security.
@@ -357,7 +357,7 @@ A simple and user-friendly currency converter application that helps users conve
 
 ---
 
-## 🎓 Education
+##  Education
 
 | Qualification | Institution | Year |
 |---|---|---|
@@ -367,7 +367,7 @@ A simple and user-friendly currency converter application that helps users conve
 
 ---
 
-## 🌱 Currently Exploring
+##  Currently Exploring
 
 ```text
 Java                 → Object-Oriented Programming & Collections
@@ -380,7 +380,7 @@ Open Source          → Git, GitHub & Collaboration
 
 ---
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 <div align="center">
 
