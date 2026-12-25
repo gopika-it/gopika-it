@@ -8,21 +8,27 @@
 
 <table border="0" width="100%">
 <tr>
-<td width="32%" align="center" valign="middle">
+<td width="35%" align="center" valign="middle">
 
-<img src="https://github.com/gopika-it.png?size=500" width="250" alt="Gopika GitHub Profile Picture"/>
+<a href="https://gopikaportfolio-ten.vercel.app/">
+<img src="https://github.com/gopika-it.png?size=500" width="280" alt="Gopika S - View My Portfolio"/>
+</a>
 
 <br/><br/>
 
-<a href="https://github.com/gopika-it">
-<img src="https://img.shields.io/badge/GitHub-@gopika--it-181717?style=for-the-badge&logo=github"/>
+<a href="https://gopikaportfolio-ten.vercel.app/">
+<img src="https://img.shields.io/badge/✦_VISIT_MY_PORTFOLIO-Explore_My_World-9370DB?style=for-the-badge&logo=vercel&logoColor=white" height="40"/>
 </a>
+
+<br/><br/>
+
+<i>My journey, projects, skills & achievements</i>
 
 </td>
 
-<td width="68%" valign="middle">
+<td width="65%" valign="middle">
 
-<h1>Hi, I'm Gopika S </h1>
+<h1>Hi, I'm Gopika S 👋</h1>
 
 <h3>B.Tech Information Technology Student</h3>
 
@@ -38,7 +44,7 @@ Passionate about software development, building practical applications, solving 
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="https://leetcode.com/Gopika_IT/">
+<a href="https://leetcode.com/u/Gopika_IT/">
 <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
@@ -54,6 +60,7 @@ Passionate about software development, building practical applications, solving 
 </tr>
 </table>
 
+---
 ---
 
 ## 👩🏻‍💻 About Me
